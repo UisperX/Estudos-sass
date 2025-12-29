@@ -1,0 +1,25 @@
+.btn {
+  width: 120px;
+  padding: 10px 0px;
+  border-radius: 20px;
+  display: block;
+  margin-top: 10px;
+  cursor: pointer;
+  &:hover {
+    border: 3px solid white;
+    transition: 0.5s;
+  }
+
+  &.btn-amarelo {
+    background-color: yellow;
+  }
+  &.btn-verde {
+    background-color: green;
+    color: purple;
+  }
+}
+.btn-roxo {
+  @extend .btn;
+  background-color: purple;
+  color: white;
+}

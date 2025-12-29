@@ -1,0 +1,17 @@
+.classe1 {
+  ul {
+    background-color: red;
+  }
+  li {
+    background-color: gray;
+    padding: 20px 0px;
+  }
+  button {
+    background-color: green;
+    cursor: pointer;
+    &:hover {
+      background-color: aqua;
+      transition: 0.5s;
+    }
+  }
+}
